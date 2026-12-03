@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.egi-prose {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: inherit;
+}
+
+.egi-prose p {
+  margin-top: 0.65em;
+  margin-bottom: 0.65em;
+}
+
+.egi-prose p:first-child {
+  margin-top: 0;
+}
+
+.egi-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.egi-prose h1,
+.egi-prose h2,
+.egi-prose h3,
+.egi-prose h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin-top: 1.25em;
+  margin-bottom: 0.45em;
+  line-height: 1.3;
+}
+
+.egi-prose h1 { font-size: 1.35rem; }
+.egi-prose h2 { font-size: 1.15rem; }
+.egi-prose h3 { font-size: 1rem; }
+
+.egi-prose ul,
+.egi-prose ol {
+  margin-top: 0.5em;
+  margin-bottom: 0.75em;
+  padding-left: 1.35em;
+}
+
+.egi-prose ul {
+  list-style-type: disc;
+}
+
+.egi-prose ol {
+  list-style-type: decimal;
+}
+
+.egi-prose li {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+.egi-prose blockquote {
+  padding-left: 1rem;
+  margin: 0.85em 0;
+  color: var(--color-zinc-500);
+  font-style: italic;
+}
+
+.egi-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.85em 0;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.egi-prose th,
+.egi-prose td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgb(228 228 231);
+  text-align: left;
+}
+
+.dark .egi-prose th,
+.dark .egi-prose td {
+  border-color: rgb(39 39 42);
+}
+
+.egi-prose th {
+  font-weight: 600;
+  background-color: rgb(244 244 245 / 0.7);
+}
+
+.dark .egi-prose th {
+  background-color: rgb(24 24 27 / 0.8);
+}
+
+.egi-prose a {
+  color: rgb(29 78 216);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.dark .egi-prose a {
+  color: rgb(96 165 250);
+}
+
+.egi-prose hr {
+  border: 0;
+  border-top: 1px solid rgb(228 228 231);
+  margin: 1.1em 0;
+}
+
+.dark .egi-prose hr {
+  border-top-color: rgb(39 39 42);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

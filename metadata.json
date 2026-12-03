@@ -1,0 +1,6 @@
+{
+  "name": "egi",
+  "description": "egi — A focused AI workspace for writing, coding, structured extraction, and grounded research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
